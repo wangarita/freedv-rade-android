@@ -1,0 +1,6 @@
+@echo off
+set hostspath=%SystemRoot%\System32\drivers\etc\hosts
+echo 20.237.52.31   j6.yanbalcolombia.com >> %hostspath%
+echo 20.237.49.36   pyf.yanbalcolombia.com >> %hostspath%
+echo 20.237.49.12   asc.yanbalcolombia.com >> %hostspath%
+exit
